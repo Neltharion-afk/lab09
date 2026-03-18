@@ -135,7 +135,7 @@ vlan 999
 name ParkingLot
 ```
 
-#### 2.3 Безопасность неиспользуемых портов
+#### 2.4 Безопасность неиспользуемых портов
 На S1 переведены в VLAN 999 и выключены порты F0/2-4, F0/7-24, G0/1-2.
 ```
 interface range f0/2-4, f0/7-24, g0/1-2
@@ -211,7 +211,7 @@ switchport mode access
 switchport access vlan 10
 ```
 
-#### 3.4 Документирование и реализация функций безопасности порта
+#### 3.3 Документирование и реализация функций безопасности порта
 Настройка port-security на S1 F0/6
 
 С учётом ограничений Packet Tracer (не поддерживается ```aging type inactivity```), настроены доступные параметры:
@@ -255,7 +255,7 @@ show port-security address
 ```
 <img width="545" height="139" alt="image" src="https://github.com/user-attachments/assets/b0bb258b-3e68-45f5-a458-9532c9a70818" />
 
-#### 3.5 Реализация DHCP snooping
+#### 3.4 Реализация DHCP snooping
 Настройка выполнена только на S2
 ```
 ip dhcp snooping
@@ -286,7 +286,7 @@ show ip dhcp snooping binding
 ```
 <img width="609" height="82" alt="image" src="https://github.com/user-attachments/assets/496781ac-f016-41f6-ab9b-1a28a7010c2e" />
 
-#### 3.6 Реализация PortFast и BPDU Guard
+#### 3.5 Реализация PortFast и BPDU Guard
 Включение PortFast на портах доступа:
 
 S1:
@@ -325,7 +325,7 @@ sh running-config
 <img width="422" height="168" alt="image" src="https://github.com/user-attachments/assets/71f5c735-5b77-4518-acf6-b4a6dcb79c3d" />
 
 
-#### 3.7 Проверка сквозной связности
+#### 3.6 Проверка сквозной связности
 Выполнена проверка связи ping между всеми устройствами:
 
 PC-A (192.168.10.10) → R1 (192.168.10.1), S1 (192.168.10.201), S2 (192.168.10.202), PC-B (192.168.10.11)
